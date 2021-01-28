@@ -12,3 +12,7 @@
 
 # Output
 ![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/html%20task-1.png)
+
+
+when you click image, it redirects you to the location of the image in a new tab
+![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/html%20task-2.png)
