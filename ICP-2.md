@@ -16,3 +16,14 @@
 
 when you click image, it redirects you to the location of the image in a new tab
 ![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/html%20task-2.png)
+
+
+
+# Grid task
+As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+•Each color grid should be 70 × 70
+•The cube should be center-aligned
+•No mandatory of colors (you can choose colors you like)
+
+# Output
+![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/grid%20task.png)
