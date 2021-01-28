@@ -13,10 +13,11 @@
 # Output
 ![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/html%20task-1.png)
 
-
 when you click image, it redirects you to the location of the image in a new tab
 ![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/html%20task-2.png)
 
+
+***
 
 
 # Grid task  
@@ -27,3 +28,12 @@ As shown in the Image II, create a 'cube-shaped color grid' using HTML elements 
 
 # Output
 ![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/grid%20task.png)
+
+***
+
+# CSS Task
+1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm  
+2.As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+
+# Output
+![](https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-2/wiki%20screenshots/css%20task.png)
