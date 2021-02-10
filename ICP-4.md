@@ -1,4 +1,4 @@
-# Web Programing ICP-3
+# Web Programing ICP-4
 ## Objective
 ### Task 1: Hover Image
 * When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text.
