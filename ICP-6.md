@@ -43,8 +43,8 @@ We will be using 2 APIs called Foursquare and EDAMAM in our application.
 <img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/search3.png" width="75%">
 
 ### Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
-<img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/search1" width="75%">
-<img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/search2" width="75%">
+<img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/search1.png" width="75%">
+<img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/search2.png" width="75%">
 
 ### If you click on map icon, you will be given direction to that location
 <img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-6/images/map.png" width="75%">
