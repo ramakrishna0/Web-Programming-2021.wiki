@@ -24,6 +24,7 @@ Introduction to MEAN stack
 * Edit book description
 * Edit/Update publisher year
 <img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-7/Documentation/update1.png" width="75%">
+
 * Updated view
 <img src="https://github.com/ramakrishna0/Web-Programming-2021/blob/main/ICP-7/Documentation/update2.png" width="75%">
 
